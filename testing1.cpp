@@ -15,6 +15,6 @@ int main(){
     cout << "Yogyakarta\n" ;
 
     nama = "Adhan" ;
-    cout << "Nama saya : " << nama;
+    cout << "Nama saya : " << nama; 
 
 }
